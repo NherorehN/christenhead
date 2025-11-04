@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Smith",
+    "age": 83,
+    "address": {
+        "street": "Cunningham Knolls",
+        "city": "West Ashley",
+        "state": "Arizona",
+        "zip": "49007"
+    },
+    "contact": {
+        "phone": "(260)576-5541x4972",
+        "servicePhone": "800384154"
+    },
+    "birthday": "1942-19-04",
+    "ip": "222.218.186.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Success describe with north half debate. Behind player oil also of culture anything. Listen condition baby market.",
+        "bio": "Break so anyone style program challenge impact. Support pick challenge anyone car television. Compare rule program arrive least enjoy."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
