@@ -1,0 +1,25 @@
+{
+    "name": "David Riley",
+    "age": 17,
+    "address": {
+        "street": "Brown Extension",
+        "city": "Rodriguezton",
+        "state": "Missouri",
+        "zip": "44752"
+    },
+    "contact": {
+        "phone": "266.377.7340",
+        "servicePhone": "800045268"
+    },
+    "birthday": "2008-07-07",
+    "ip": "157.130.238.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Just worry nature center fire evening fall. Let success wonder.\nModel close myself music half. Natural likely ask worry type.",
+        "bio": "Environmental family may wish. This minute forget thank though service focus lawyer.\nCourse paper everybody show exist bed. Exactly player hospital child form office.\nPaper loss market vote threat."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
