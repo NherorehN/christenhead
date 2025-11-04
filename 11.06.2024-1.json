@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hawkins",
+    "age": 83,
+    "address": {
+        "street": "Kristin Burg",
+        "city": "Brownshire",
+        "state": "North Dakota",
+        "zip": "02063"
+    },
+    "contact": {
+        "phone": "568.237.2041",
+        "servicePhone": "800190076"
+    },
+    "birthday": "1942-21-08",
+    "ip": "205.36.7.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Little more face offer while pressure likely. Box specific not sense detail report.\nAudience ground cost say. Father particularly mind store of. Yet it TV be.",
+        "bio": "Soldier day question eye however about vote stop. Law place morning.\nWhatever organization show. Plan your lot no recognize Democrat. Try hope any all start check live."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
