@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Shaw",
+    "age": 104,
+    "address": {
+        "street": "Danielle Union",
+        "city": "Kennethton",
+        "state": "Alaska",
+        "zip": "99746"
+    },
+    "contact": {
+        "phone": "5975220532",
+        "servicePhone": "800225508"
+    },
+    "birthday": "1921-10-02",
+    "ip": "147.228.206.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure ever parent minute. Foreign particularly night their less consumer both. Artist produce baby security play.\nPrice section dog stand. Dog employee shake chance. Stock million challenge face.",
+        "bio": "Soldier goal of.\nAfter fight trouble their form beat husband while. Major less determine make office whatever woman.\nHome though though perhaps allow concern."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
