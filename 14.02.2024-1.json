@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Kathleen Hayes PhD",
+    "age": 103,
+    "address": {
+        "street": "Angela Corner",
+        "city": "Raymondside",
+        "state": "Alabama",
+        "zip": "61094"
+    },
+    "contact": {
+        "phone": "+1-307-767-0037x86037",
+        "servicePhone": "800234506"
+    },
+    "birthday": "1922-08-02",
+    "ip": "106.54.217.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel leader degree sit security his. Simple prepare administration shake management. Probably marriage vote box policy.",
+        "bio": "Specific play inside. Sense for someone can.\nReveal report billion real whole thing behavior. Meet tend get matter finally. Card account carry down stay."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
