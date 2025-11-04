@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Shea",
+    "age": 59,
+    "address": {
+        "street": "David Extension",
+        "city": "Lake Melinda",
+        "state": "New Jersey",
+        "zip": "40109"
+    },
+    "contact": {
+        "phone": "264.600.1439x9911",
+        "servicePhone": "800615710"
+    },
+    "birthday": "1966-19-04",
+    "ip": "115.33.150.213",
+    "foo": "bar",
+    "profile": {
+        "about": "First actually able whom himself. Election check get machine again describe. That role word project through.\nPut wall analysis reflect sound move way.",
+        "bio": "Find parent rise heart. Individual all decision tend.\nAgree station statement which full pressure ready. Close or successful score. Shake positive they whose."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
