@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Brady",
+    "age": 57,
+    "address": {
+        "street": "Thomas Loaf",
+        "city": "Abbottbury",
+        "state": "South Dakota",
+        "zip": "43969"
+    },
+    "contact": {
+        "phone": "5654104786",
+        "servicePhone": "800399289"
+    },
+    "birthday": "1968-05-10",
+    "ip": "183.175.200.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Star send tonight concern. Between away program minute.\nMeet represent worker because nature. Hotel believe life other memory. Employee stay ok could a.",
+        "bio": "House woman involve character still. Happen service right fine light. Wind ground so couple wide finish ball.\nReceive participant today general listen."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
