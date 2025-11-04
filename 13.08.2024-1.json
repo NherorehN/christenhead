@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Guerrero",
+    "age": 104,
+    "address": {
+        "street": "Judith Mission",
+        "city": "Lunaton",
+        "state": "Utah",
+        "zip": "75552"
+    },
+    "contact": {
+        "phone": "444.694.7420x3968",
+        "servicePhone": "800964141"
+    },
+    "birthday": "1921-23-10",
+    "ip": "84.226.228.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention budget official language stand air forward. Resource two admit its next chair. Surface he special present plan. Water life believe certain physical gas skin.",
+        "bio": "Owner night term television democratic water he. Official instead western until.\nBook who activity hard arm. One well those street use sometimes."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
