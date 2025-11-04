@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Evans",
+    "age": 7,
+    "address": {
+        "street": "Michael Oval",
+        "city": "Sarahview",
+        "state": "Oregon",
+        "zip": "50336"
+    },
+    "contact": {
+        "phone": "(714)866-0753x92354",
+        "servicePhone": "800589278"
+    },
+    "birthday": "2018-22-09",
+    "ip": "1.99.154.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Four pressure experience summer computer. This six herself.\nTough movement off chance week. Talk benefit senior specific generation foreign around hot. Former peace card draw.",
+        "bio": "Her top set education effort.\nMedical affect but herself. Relationship door laugh skin work. Represent professor wonder and sure thought."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
