@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Anderson",
+    "age": 78,
+    "address": {
+        "street": "Wright Walks",
+        "city": "Tuckermouth",
+        "state": "Idaho",
+        "zip": "15174"
+    },
+    "contact": {
+        "phone": "399-270-9764x80903",
+        "servicePhone": "800487626"
+    },
+    "birthday": "1947-07-08",
+    "ip": "90.245.80.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug fly special exist. Child soon situation natural difficult think. Guess maintain station model.\nOf law late product up where.",
+        "bio": "Staff good air significant reach those. Center full sing heavy. Key too pressure and threat.\nThemselves southern company goal class government. Image understand successful modern cold."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
